@@ -1,0 +1,111 @@
+<html><head><title>Exam</title></head>
+<body bgcolor="cyan">
+<center><h1><u>ONLINE EXAM</u></h2></center>
+<table border="0">
+<form name="exam" method="post" onsubmit="return Submit()">
+<tr>
+<td>
+ENTER YOUR NAME:
+</td>
+<td>
+<input type="text" name="name"><br><br>
+</td>
+</tr>
+<tr>
+<td>
+ENTER YOUR REGISTER NO:
+</td>
+<td>
+<input type="text" name="reg"><br><br>
+</td>
+</tr>
+<td>
+<tr>
+<td>
+DATE:
+</td>
+<td>
+<input type="date" name="date">
+</td>
+</tr>
+<br>
+<br>
+</table>
+<center><u><h3>QUESTIONS</h3></u></center>
+<br><br>
+1.What does HTML stand for?<br>
+<input type="radio"  name="q1" value="A">HTPER TEXT MARKUP LANGUAGE<BR>
+<input type="radio"   name="q1" value="B">HIGH TEST MACHINE LANGUAGE<br>
+<input type="radio"  name="q1" value="C">SIMPLE MARKUP LANGUAGE<br>
+
+2.HOW MANY HEADING Tags are available in HTML?<br>
+<input type="radio" name="q2" value="A">6<BR>
+<input type="radio"  name="q2" value="B">4<br>
+<input type="radio"  name="q2" value="C">3<br>
+
+3.What is the difference between opening and closing tags?<br>
+<input type="radio" name="q3" value="A">Both have slash<BR>
+<input type="radio" name="q3" value="B">closing tag has a slash<br>
+<input type="radio" name="q3" value="C">there is no difference<br>
+
+4.Whhich tag is used to create a hyperlink?<br>
+<input type="radio" name="q4" value="A">&lt;a&gt;<BR>
+<input type="radio" name="q4" value="B">&lt;p&gt;<br>
+<input type="radio" name="q4" value="C">&lt;h1&gt;<br>
+
+5.Which tag is used to insert an image?<br>
+<input type="radio" name="q5" value="A">&lt;img&gt;<BR>
+<input type="radio" name="q5" value="B">&lt;table&gt;<br>
+<input type="radio" name="q5" value="C">&lt;body&gt;<br>
+<center>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</center>
+
+</form>
+<script>
+function Submit()
+{
+if(document.exam.name.value=="" || document.exam.name.value==null)
+{
+alert("NAME cant be blank!!");
+return false;
+}
+
+if(document.exam.reg.value=="" || document.exam.reg.value==null)
+{
+alert("NAME cant be blank!!");
+return false;
+}
+
+
+var m=0;
+if(document.exam.q1.value=="A")
+m=m+1;
+
+if(document.exam.q2.value=="A")
+m=m+1;
+
+if(document.exam.q3.value=="B")
+m=m+1;
+
+if(document.exam.q4.value=="A")
+m=m+1;
+
+if(document.exam.q1.value=="A")
+m=m+1;
+alert("THANKYOU for attending the exam.your score is "+ m + " out of 5");
+return false;
+
+
+
+
+
+
+
+
+
+}
+</script>
+</body>
+</html>
